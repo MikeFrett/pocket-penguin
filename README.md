@@ -2,6 +2,8 @@
 
 A little virtual penguin for your desktop.
 
+![Pocket Penguin screenshot](ppeng1.png)
+
 ## You need
 
 Python 3 (usually already installed) and pygame.
