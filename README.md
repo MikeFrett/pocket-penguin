@@ -2,7 +2,7 @@
 
 A little virtual penguin for your desktop.
 
-![Pocket Penguin screenshot](ppeng1.png)
+![Pocket Penguin screenshot](ppeng.png)
 
 ## You need
 
