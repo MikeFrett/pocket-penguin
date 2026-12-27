@@ -618,8 +618,8 @@ while running:
 
             pygame.draw.polygon(screen, BEAK_ORANGE, [(pet_x + waddle_offset, beak_y + 8), (pet_x - 8 + waddle_offset, beak_y), (pet_x + 8 + waddle_offset, beak_y)])
 
-            # Santa hat, worn all December
-            if time.localtime().tm_mon == 12:
+            # Santa hat, worn on Christmas Eve and Christmas Day
+            if time.localtime().tm_mon == 12 and time.localtime().tm_mday in (24, 25):
                 hat_x, hat_y = pet_x + waddle_offset, body_y + int(body_h * 0.08)
                 half = int(size * 0.42)
                 tip = (hat_x - half - 6, hat_y - int(size * 0.3))
